@@ -1,0 +1,299 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins' sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(4, 23, 24, 0.986);
+    position: fixed;
+    width: 100%;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    padding: 5px;
+    border-top-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    color: orangered;
+    background-color: black;
+}
+
+.logo span {
+    color: tan;
+    font-size: 14px;
+    font-family: cursive;
+}
+
+.nav-links {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    gap: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-links li {
+    margin-right: 50px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: tan;
+}
+
+a:hover {
+    color: lawngreen;
+}
+
+.hamburger {
+display: none;
+cursor: pointer;
+border: none;
+background: none;
+}
+
+.hamburger div {
+    width: 25px;
+    height: 3px;
+    background-color:crimson;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 768px){
+    .nav-links {
+        position: fixed;
+        top: 60px;
+        right: 0;
+        background-color: rgb(5, 23, 24);
+        width: 30%;
+        display: none;
+        transition: 0.3s;
+        flex-direction: column;
+        align-items: center;
+        height: 50vh;
+    }
+
+    .nav-links li {
+        margin: 15px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-active {
+        display: flex;
+    }
+
+    .toggle .line1 {
+        transform: rotate(-45deg) translate(-5px, 6px);
+    }
+
+    .toggle .line2 {
+        opacity: 0;
+    }
+
+    .toggle .line3 {
+        transform: rotate(45deg) translate(-5px, 6px);
+    }
+}
+
+.hero {
+    background-size: cover;
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+}
+
+.hero-content {
+    padding: 10px;
+}
+
+.hero-content img {
+    width: 200px;
+    height: 200px;
+    object-fit: fill;
+    border-radius: 100px;
+    box-sizing: content-box;
+}
+
+#home {
+    background-color: rgb(0, 0, 0);
+}
+
+.hero-content h1 {
+color: tan;
+}
+
+.hero-content h4 {
+    color: orangered;
+}
+
+.fa-x {
+    color: white;
+}
+
+.fa-instagram {
+color: pink;
+}
+
+.social-links a {
+    margin: 0 10px;
+    font-size: 1.5em;
+}
+
+.fa-facebook {
+    color: blue;
+}
+
+.fa-snapchat {
+    color: yellow;
+}
+
+.about {
+    padding: 80px 20px;
+    background-color: rgba(0, 0, 0, 0.966);
+    min-height: 90vh;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about h3 {
+    color: crimson;
+    justify-content: center;
+    text-align: center;
+    border-radius: 100px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(0, 0, 0);
+}
+
+.about p {
+    font-size: 15px;
+    margin-bottom: 20px;
+    color: tan;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.about ul {
+    list-style: none;
+    color: tan;
+    font-size: 15px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#projects-container {
+justify-content: center;
+min-height: 90vh;
+gap: 20px;
+padding: 20px;
+margin: 20px;
+background-color: rgba(0, 0, 0, 0.959);
+}
+
+ #projects-container h1 {
+    text-align: center;
+    padding: 20px;
+    color: tan;
+    }
+
+.project-card {
+    border: 1px solid white;
+    padding: 20px;
+    margin: 20px;
+    width: 250px;
+    display: inline-block;
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    max-width: 250px;
+}
+
+.project-card h2 {
+    font-size: 15px;
+    color: tan;
+    padding: 5px;
+    margin-bottom: 5px;
+
+}
+.project-card p {
+    color: crimson;
+    margin: 3px;
+    margin-top: 2px;
+    font-size: smaller;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.project-card a {
+    text-decoration: none;
+    color: tan;
+    margin: 3px;
+}
+
+.project-card a:hover {
+    color: lawngreen;
+}
+
+#contact {
+    padding: 50px;
+    background-color: white;
+    min-height: 90vh;
+}
+
+#contact h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: black;
+}
+
+#contact-form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: black;
+    font-size: large;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 50px;
+}
+
+#contact-form button[type="submit"] {
+    background-color: black;
+    padding: 10px 20px;
+    color: tan;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
